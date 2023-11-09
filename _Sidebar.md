@@ -1,1 +1,1 @@
-[MemoHtml](Memo HTML)
+[MemoHtml](https://github.com/info-telecom-strasbourg/formations-web/wiki/Memo-HTML)
