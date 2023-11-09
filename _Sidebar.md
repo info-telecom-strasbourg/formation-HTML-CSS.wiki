@@ -17,8 +17,7 @@
     - [Sélecteurs d'Identifiant](https://github.com/info-telecom-strasbourg/formations-web/wiki/Memo-CSS#le-s%C3%A9lecteur-didentifiant)
     - [Sélecteurs d'Attributs](https://github.com/info-telecom-strasbourg/formations-web/wiki/Memo-CSS#le-s%C3%A9lecteur-dattribut)
     - [Sélecteurs de Pseudo-Classes](https://github.com/info-telecom-strasbourg/formations-web/wiki/Memo-CSS#le-s%C3%A9lecteur-de-pseudo-classes)
-    - [Sélecteurs de Pseudo-Éléments](https://github.com/info-telecom-strasbourg/formations-web/wiki/Memo-CSS#le-s%C3%A9lecteur-de-pseudo-
-%C3%A9l%C3%A9ments)
+    - [Sélecteurs de Pseudo-Éléments](https://github.com/info-telecom-strasbourg/formations-web/wiki/Memo-CSS#le-s%C3%A9lecteur-de-pseudo-%C3%A9l%C3%A9ments)
     - [Sélecteurs Combinés](https://github.com/info-telecom-strasbourg/formations-web/wiki/Memo-CSS#s%C3%A9lecteurs-combin%C3%A9s)
 
   - [Les Propriétés CSS](https://github.com/info-telecom-strasbourg/formations-web/wiki/Memo-CSS#les-propri%C3%A9t%C3%A9s-css)
