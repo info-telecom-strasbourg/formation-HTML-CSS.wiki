@@ -1,6 +1,4 @@
-# Memo CSS
-
-## Informations Importantes
+# Informations Importantes
 
 Ce document ne comprend pas toutes les propriétés CSS, mais uniquement une sélection des plus importantes. Si vous voulez avoir accès à toutes les propriétés, vous pouvez vous rendre sur le site de [Mozilla Developer](https://developer.mozilla.org/fr/docs/Web/CSS).
 
@@ -12,9 +10,9 @@ Quelques liens utiles :
 - [Les Animations en CSS](https://css-tricks.com/almanac/properties/a/animation/)
 - [Valeur par défaut des balises HTML](https://www.w3schools.com/cssref/css_default_values.php)
 
-## Les Sélecteurs CSS
+# Les Sélecteurs CSS
 
-### Le sélecteur d'éléments
+## Le sélecteur d'éléments
 
 > ```css
 > p {
@@ -25,7 +23,7 @@ Quelques liens utiles :
 >
 > Sélectionne tous les éléments `<p>`
 
-### Le sélecteur de classe
+## Le sélecteur de classe
 
 > ```css
 > .center {
@@ -45,7 +43,7 @@ Quelques liens utiles :
 >
 > Sélectionne tous les éléments `<p>` avec la classe `center`
 
-### Le sélecteur d'identifiant
+## Le sélecteur d'identifiant
 
 > ```css
 > #center {
@@ -56,7 +54,7 @@ Quelques liens utiles :
 >
 > Sélectionne l'élément avec l'identifiant `center`
 
-### Le sélecteur d'attribut
+## Le sélecteur d'attribut
 
 Ce sélecteur peut être très complexe. Pour plus d'information, voir [ici](https://www.w3schools.com/css/css_attribute_selectors.asp).
 
@@ -68,7 +66,7 @@ Ce sélecteur peut être très complexe. Pour plus d'information, voir [ici](htt
 >
 > Sélectionne tous les éléments `<input>` avec l'attribut `type="text"`
 
-### Le sélecteur de pseudo-classes
+## Le sélecteur de pseudo-classes
 
 > ```css
 > a:hover {
@@ -78,7 +76,7 @@ Ce sélecteur peut être très complexe. Pour plus d'information, voir [ici](htt
 >
 > Sélectionne tous les éléments `<a>` lorsque la souris est au-dessus
 
-#### Liste des pseudo-classes
+### Liste des pseudo-classes
 
 Cette liste ne contient que les pseudo-classes principalement utilisées pour plus d'infos voir [ici](https://www.w3schools.com/css/css_pseudo_classes.asp)
 
@@ -97,7 +95,7 @@ Cette liste ne contient que les pseudo-classes principalement utilisées pour pl
 | [:nth-child(n)](https://www.w3schools.com/cssref/sel_nth-child.asp)  | Sélectionne le n<sup>ème</sup> élément enfant <br/> On peut aussi sélectionner un élément sur deux avec `:nth-child(2n+1)` |
 | [:checked](https://www.w3schools.com/cssref/sel_checked.asp)         | Sélectionne les éléments cochés (checkbox)                                                                                 |
 
-### Le sélecteur de pseudo-éléments
+## Le sélecteur de pseudo-éléments
 
 > ```css
 > p::after {
@@ -107,7 +105,7 @@ Cette liste ne contient que les pseudo-classes principalement utilisées pour pl
 >
 > Sélectionne les éléments `<p>` et ajoute du contenu après
 
-#### Liste des pseudo-éléments
+### Liste des pseudo-éléments
 
 | Pseudo-élément                                                         | Description                                 |
 | ---------------------------------------------------------------------- | ------------------------------------------- |
@@ -118,9 +116,9 @@ Cette liste ne contient que les pseudo-classes principalement utilisées pour pl
 | [::marker](https://www.w3schools.com/cssref/sel_marker.asp)            | Sélectionne le marqueur d'une liste         |
 | [::selection](https://www.w3schools.com/cssref/sel_selection.asp)      | Sélectionne le texte sélectionné            |
 
-### Sélecteurs combinés
+## Sélecteurs combinés
 
-#### Sélection de plusieurs éléments
+### Sélection de plusieurs éléments
 
 > ```css
 > h1, h2, h3 {
@@ -131,7 +129,7 @@ Cette liste ne contient que les pseudo-classes principalement utilisées pour pl
 >
 > Sélectionne tous les éléments `<h1>`, `<h2>` et `<h3>`
 
-#### Sélection d'éléments enfants
+### Sélection d'éléments enfants
 
 > ```css
 > div p {
@@ -142,7 +140,7 @@ Cette liste ne contient que les pseudo-classes principalement utilisées pour pl
 >
 > Sélectionne tous les éléments `<p>` qui sont enfants d'un élément `<div>`
 
-#### Sélection d'éléments descendants
+### Sélection d'éléments descendants
 
 > ```css
 > div > p {
@@ -153,7 +151,7 @@ Cette liste ne contient que les pseudo-classes principalement utilisées pour pl
 >
 > Sélectionne tous les éléments `<p>` qui sont descendants d'un élément `<div>`
 
-#### Sélection éléments adjacents
+### Sélection éléments adjacents
 
 > ```css
 > div + p {
@@ -164,9 +162,9 @@ Cette liste ne contient que les pseudo-classes principalement utilisées pour pl
 >
 > Sélectionne tous les éléments `<p>` qui sont directement suivis d'un élément `<div>`
 
-## Les Propriétés CSS
+# Les Propriétés CSS
 
-### Les propriétés de couleur et de fond
+## Les propriétés de couleur et de fond
 
 | Propriété                                                                                    | Valeurs possibles                                                                      | Description                                                                                                                                                                                        |
 | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -182,7 +180,7 @@ Cette liste ne contient que les pseudo-classes principalement utilisées pour pl
 | [background-clip](https://developer.mozilla.org/fr/docs/Web/CSS/background-clip)             | `border-box`, <br/> `padding-box`, <br/> `content-box`, <br/> `text`                   | Zone de remplissage du fond                                                                                                                                                                        |
 | [opacity](https://developer.mozilla.org/fr/docs/Web/CSS/opacity)                             | `0.5`                                                                                  | Opacité de l'élément                                                                                                                                                                               |
 
-### Les propriétés de boîtes
+## Les propriétés de boîtes
 
 | Propriété                                                                                                                                                                                     | Valeurs possibles                                               | Description                                                                             |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
@@ -197,7 +195,7 @@ Cette liste ne contient que les pseudo-classes principalement utilisées pour pl
 | [border-radius](https://developer.mozilla.org/fr/docs/Web/CSS/border-radius)                                                                                                                  | `10px`, <br/> `50%`                                             | Arrondi des angles de la boîte                                                          |
 | [box-shadow](https://developer.mozilla.org/fr/docs/Web/CSS/box-shadow)                                                                                                                        | `1px 1px 1px #000` <br/> (horizontal, vertical, fondu, couleur) | Ombre de la boîte                                                                       |
 
-### Les propriétés de positionnement
+## Les propriétés de positionnement
 
 Pour plus d'informations sur le positionnement, voir les guides [flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/), [grid](https://css-tricks.com/snippets/css/complete-guide-grid/) et [position](https://developer.mozilla.org/fr/docs/Web/CSS/position).
 
@@ -216,7 +214,7 @@ Pour plus d'informations sur le positionnement, voir les guides [flexbox](https:
 | [left](https://developer.mozilla.org/fr/docs/Web/CSS/left)             | `10px`, <br/> `auto`                                                        | Positionnement de l'élément par rapport à gauche |
 | [z-index](https://developer.mozilla.org/fr/docs/Web/CSS/z-index)       | `1`, <br/> `auto`                                                           | Ordre d'affichage lors de superposition          |
 
-### Les propriétés de texte
+## Les propriétés de texte
 
 | Propriété                                                                        | Valeurs possibles                                                                   | Description                                                                                         |
 | -------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
@@ -239,7 +237,7 @@ Pour plus d'informations sur le positionnement, voir les guides [flexbox](https:
 | [word-break](https://developer.mozilla.org/fr/docs/Web/CSS/word-break)           | `normal`, <br/> `break-all`, <br/> `keep-all`                                       | Gestion du retour à la ligne pour les mots                                                          |
 | [text-shadow](https://developer.mozilla.org/fr/docs/Web/CSS/text-shadow)         | `1px 1px 1px #000`                                                                  | Ombre du texte                                                                                      |
 
-### Propriétés de liste
+## Propriétés de liste
 
 | Propriété                                                                        | Valeurs possibles                                                                                                                                         | Description                                                                        |
 | -------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
@@ -248,7 +246,7 @@ Pour plus d'informations sur le positionnement, voir les guides [flexbox](https:
 | [list-style-position](https://developer.mozilla.org/fr/docs/Web/CSS/list-style)  | `inside`, <br/> `outside`                                                                                                                                 | Position de la liste                                                               |
 | [list-style-image](https://developer.mozilla.org/fr/docs/Web/CSS/list-style)     | `url('image.png')`                                                                                                                                        | Image de la liste                                                                  |
 
-### Propriétés de tableau
+## Propriétés de tableau
 
 | Propriété                                                                        | Valeurs possibles            | Description                       |
 | -------------------------------------------------------------------------------- | ---------------------------- | --------------------------------- |
@@ -256,7 +254,7 @@ Pour plus d'informations sur le positionnement, voir les guides [flexbox](https:
 | [empty-cell](https://developer.mozilla.org/fr/docs/Web/CSS/empty-cells)          | `show`, <br/> `hide`         | Gestion des cellules vides        |
 | [caption-side](https://developer.mozilla.org/fr/docs/Web/CSS/caption-side)       | `top`, <br/> `bottom`        | Position du titre du tableau      |
 
-### Propriétés des éléments interactifs
+## Propriétés des éléments interactifs
 
 | Propriété                                                      | Valeurs possibles                        | Description          |
 | -------------------------------------------------------------- | ---------------------------------------- | -------------------- |
