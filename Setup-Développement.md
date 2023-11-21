@@ -6,7 +6,7 @@
 
 Pour le développement web, pas besoin de vous expliquer pourquoi il faut un navigateur internet. Je vous conseille d'utiliser [Google Chrome](https://www.google.com/chrome/) (ou tout autre navigateur tournant sur chromium) ou [Firefox](https://www.mozilla.org/fr/firefox/new/).
 
-### <div style="display: flex; align-items: center; gap: 1rem;"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/2048px-Visual_Studio_Code_1.35_icon.svg.png" height=30> [Visual Studio Code](https://code.visualstudio.com/download)</div>
+### <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/2048px-Visual_Studio_Code_1.35_icon.svg.png" height=30> [Visual Studio Code](https://code.visualstudio.com/download)
 
 C'est un éditeur de code gratuit et open source. Il est très populaire et très utilisé dans le monde du développement web.
 
