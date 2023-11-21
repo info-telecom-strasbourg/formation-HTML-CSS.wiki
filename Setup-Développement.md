@@ -2,7 +2,7 @@
 
 ## Les outils
 
-### <div style="display: flex; align-items: center; gap: 1rem;"><img src="https://upload.wikimedia.org/wikipedia/fr/e/e5/IE7.png" style="height: 3rem"> Un Navigateur Internet </div>
+### <div style="display: flex; align-items: center; gap: 1rem;"><img src="https://upload.wikimedia.org/wikipedia/fr/e/e5/IE7.png" style="height: 30px"> Un Navigateur Internet </div>
 
 Pour le développement web, pas besoin de vous expliquer pourquoi il faut un navigateur internet. Je vous conseille d'utiliser [Google Chrome](https://www.google.com/chrome/) (ou tout autre navigateur tournant sur chromium) ou [Firefox](https://www.mozilla.org/fr/firefox/new/).
 
