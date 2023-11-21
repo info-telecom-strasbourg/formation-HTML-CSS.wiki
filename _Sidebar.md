@@ -1,3 +1,11 @@
+- [Setup](https://github.com/info-telecom-strasbourg/formation-HTML-CSS/wiki/Setup-D%C3%A9veloppement)
+
+  - [Les outils](https://github.com/info-telecom-strasbourg/formation-HTML-CSS/wiki/Setup-D%C3%A9veloppement#les-outils)
+
+  - [Les extensions](https://github.com/info-telecom-strasbourg/formation-HTML-CSS/wiki/Setup-D%C3%A9veloppement#les-extensions)
+
+  - [Configuration de VSCode](https://github.com/info-telecom-strasbourg/formation-HTML-CSS/wiki/Setup-D%C3%A9veloppement#ma-configuration-vscode)
+
 - [Memo HTML](https://github.com/info-telecom-strasbourg/formations-web/wiki/Memo-HTML)
 
   - [Balises de Premier Niveau](https://github.com/info-telecom-strasbourg/formations-web/wiki/Memo-HTML#balises-de-premier-niveau)
