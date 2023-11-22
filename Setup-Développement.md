@@ -39,7 +39,7 @@ Elle est payante mais vous pouvez l'avoir gratuitement grâce à votre statut d'
 ### <img src="https://streetsidesoftware.gallerycdn.vsassets.io/extensions/streetsidesoftware/code-spell-checker/3.0.1/1694424431035/Microsoft.VisualStudio.Services.Icons.Default" height=30> [Code Spell Checker 🚨⚒️](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
 
 Permet de vérifier l'orthographe dans votre code. <br/>
-Par défaut, cette extension ne supporte que l'anglais. Installez [cette extension](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker-french) pour avoir le support du français, puis mettre à jour les paramètres de vscode avec [cette ligne]().
+Par défaut, cette extension ne supporte que l'anglais. Installez [cette extension](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker-french) pour avoir le support du français, puis mettre à jour les paramètres de vscode avec [cette ligne](https://github.com/info-telecom-strasbourg/formation-HTML-CSS/wiki/Setup-D%C3%A9veloppement#support-du-fran%C3%A7ais-pour-code-spell-checker).
 
 ### <img src="https://usernamehw.gallerycdn.vsassets.io/extensions/usernamehw/errorlens/3.15.0/1697984181323/Microsoft.VisualStudio.Services.Icons.Default" height=30> [Error Lens 🚨⚒️](https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens)
 
