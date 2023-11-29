@@ -1,5 +1,7 @@
 # Formation HTML / CSS
 
+Lien du [TP](https://www.figma.com/file/gVh3cDsvhrMmp2nU3S1A9Z/Formation-HTML-%2F-CSS?type=design&node-id=1%3A2&mode=design&t=xH604VqGkrX9PToF-1)
+
 ## Le langage HTML
 
 - Définit la structure d'un document
@@ -65,16 +67,60 @@ Voici un exemple de formulaire html :
 - Les sélecteurs peuvent être des balises, des classes ou des id.
 - On modifie une liste de propriétés pour changer le style d'un élément.
 
+Exemple : 
+```css
+p {
+  color: red;
+  font-size: 16px;
+}
+```
+
+Pour plus d'informations voir le [memo CSS](https://github.com/info-telecom-strasbourg/formation-HTML-CSS/wiki/Memo-CSS).
+
+### Comment ça marche ?
+
+Pour ajouter du style à votre document vous avez plusieurs méthodes :
+- Utiliser l'attribut style sur une balise HTML : `<p style="color: red;">Mon texte</p>` (🚨 à éviter)
+- Utiliser les balises `<style></style>` dans l'en tête de votre document HTML (🚨 à éviter)
+- Utiliser un fichier CSS externe : pour cela il faut ajouter `<link rel="stylesheet" href="FICHIER.css" />` à votre entête du fichier HTML (à privilégier)
+
 Voici le code CSS que je recommande d'utiliser pour commencer un site web :
 ```css
+:root {
+  /* Couleurs */
+}
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-body {
+html {
   overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+```
+
+### Les flexbox
+
+Les flexbox sont un moyen de positionner les éléments sur une page web. Il faut les utiliser dès que vous avez besoin d'aligner des éléments.
+
+Voir sur ce [lien](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) pour plus d'informations.
+
+### Les grilles
+
+Les grilles sont un autre moyen de positionner les éléments sur une page web. Elles sont moins utiles que les flexbox mais dans certains cas plus pratiques.
+
+
+### Les media queries
+
+Les media queries permettent de modifier le style d'un élément en fonction de la taille de l'écran. Elles sont très utiles pour faire un site web responsive.
+
+Je vous conseille d'utiliser la syntaxe suivante : 
+```css
+@media screen and (max-width: 768px) {
+  /* Votre code CSS */
 }
 ```
 
@@ -91,10 +137,10 @@ body {
 - Utiliser les variables CSS pour éviter de répéter du code. Cela vous permet dans le cas ou vous voulez changer une couleur de ne pas avoir à changer toutes les occurrences de cette couleur dans votre code.
 - Pensez à vérifier régulièrement le rendu de votre site quand vous ajoutez des styles.
 
-### Accessibilité
+### Accessibilité et responsive
 
 - Penser que les moteurs de recherche lisent la page html : il faut par exemple toujours mettre l'attribut `alt` à une balise `<img />` pour que le moteur de rechercher comprenne à quoi cela correspond.
-- N'oubliez pas de penser votre site web pour tous les formats d'écrans. La majorité des utilisateurs web sont aujourd'hui sur mobile.
+- N'oubliez pas de faire un site web "responsive", c'est à dire qui s'adapte à la taille de l'écran. Pour cela, vous pouvez utiliser les media queries CSS et préférer les unités comme `%` ou `rem` pour votre CSS.
 
 ### Pour le design du site
 
@@ -104,6 +150,7 @@ body {
 
 ## Pour aller plus loin
 
-- La chaîne de grafikart
-- PRATIQUEZ
+- PRATIQUEZ : c'est le meilleur moyen de progresser. Je vous conseille au début de ne pas utiliser ChatGPT ou Copilot pour coder votre site web. Apprenez à rechercher sur StackOverflow ou dans la documentation lorsque vous rencontrez un problème.
+- La chaîne de [grafikart](https://www.youtube.com/@grafikart/videos) sur YouTube. Il y a beaucoup de vidéos sur le HTML et le CSS. Elles vous permettent de revoir un concept que vous n'avez pas bien compris de manière claire et visuelle.
 - Reproduire des sites web (par exemple google ou wikipedia)
+- Ne vous lancez pas directement dans votre gros projet et essayez d'abord de faire 2 ou 3 sites web simples pour vous entraîner.
