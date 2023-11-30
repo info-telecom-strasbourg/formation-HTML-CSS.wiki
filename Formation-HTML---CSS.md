@@ -2,9 +2,11 @@
 
 Lien du [TP](https://www.figma.com/file/gVh3cDsvhrMmp2nU3S1A9Z/Formation-HTML-%2F-CSS?type=design&node-id=1%3A2&mode=design&t=xH604VqGkrX9PToF-1)
 
+Vous pouvez télécharger la correction et les images utilisées [ici](https://github.com/info-telecom-strasbourg/formation-HTML-CSS)
+
 ## Le langage HTML
 
-- Définit la structure d'un document
+- Définit la structure du document : il ne faut pas se soucier du style du document (couleurs, alignement, taille etc...) lorsque l'on écrit du HTML. C'est le rôle du CSS.
 - Permet aux moteurs de recherche de comprendre votre site
 - Un fichier HTML correspond à une page web. Il doit avoir l'extension `.html`
 - Le fichier HTML racine d'un site web est appelé `index.html` (page d'accueil)
@@ -33,10 +35,37 @@ Pour plus d'informations voir le [memo HTML](https://github.com/info-telecom-str
 
 Contient des informations sur le document. Ces informations doivent être situées entre les balises `<head></head>`.
 
-- `<title></title>` : Le titre de la page. Il est affiché dans l'onglet du navigateur.
+- `<title></title>` : Le titre de la page. Il est affiché en haut dans l'onglet du navigateur.
 - `<meta charset="UTF-8" />` : Définit l'encodage du document. Il est important de le définir pour que les caractères spéciaux soient affichés correctement.
 - `<meta name="description" content="Ma description" />` : Définit la description de la page. Cette description est utilisée par les moteurs de recherche pour afficher un résumé de la page.
 - `<link rel="icon" href="favicon.ico" />` : Définit l'icône de la page. Cette icône est affichée dans l'onglet du navigateur.
+
+### Le corps
+
+Le corps contient tout le contenu visible de la page. Il doit être situé entre les balises `<body></body>`. C'est ici que vous allez mettre tout le contenu de votre page.
+
+
+### Les images
+
+Pour ajouter une image à votre page, il faut utiliser la balise `<img />`. Cette balise est autofermante, c'est à dire qu'elle n'a pas de balise de fermeture. Elle a 2 attributs obligatoires : `src` et `alt`.
+- `src` : le chemin vers l'image
+- `alt` : le texte alternatif qui est affiché si l'image ne peut pas être chargée (vu également par les moteurs de recherche)
+
+```html
+<img src="/assets/image/mon-image.jpg" alt="Mon image" />
+```
+
+### Ajouter des icônes
+
+Pour ajouter des icônes, il est recommandé d'utiliser un outil comme [fontawesome](https://fontawesome.com/).
+
+Voici le code à ajouter dans l'en tête de votre document HTML pour utiliser fontawesome :
+```html
+<!-- Mon kit pour pouvoir importer les icônes -->
+<script src="https://kit.fontawesome.com/7f977830a6.js" crossorigin="anonymous"></script>
+```
+
+Vous pouvez ensuite utiliser les icônes de fontawesome dans votre code HTML.
 
 ### Les formulaires
 
@@ -80,16 +109,12 @@ Pour plus d'informations voir le [memo CSS](https://github.com/info-telecom-stra
 ### Comment ça marche ?
 
 Pour ajouter du style à votre document vous avez plusieurs méthodes :
-- Utiliser l'attribut style sur une balise HTML : `<p style="color: red;">Mon texte</p>` (🚨 à éviter)
-- Utiliser les balises `<style></style>` dans l'en tête de votre document HTML (🚨 à éviter)
+- ~~Utiliser l'attribut style sur une balise HTML : `<p style="color: red;">Mon texte</p>`~~ (🚨 à éviter)
+- ~~Utiliser les balises `<style></style>` dans l'en tête de votre document HTML~~ (🚨 à éviter)
 - Utiliser un fichier CSS externe : pour cela il faut ajouter `<link rel="stylesheet" href="FICHIER.css" />` à votre entête du fichier HTML (à privilégier)
 
-Voici le code CSS que je recommande d'utiliser pour commencer un site web :
+Voici le code CSS que je recommande d'ajouter au début de votre fichier CSS pour éviter d'avoir des problèmes de mise en page :
 ```css
-:root {
-  /* Couleurs */
-}
-
 * {
   margin: 0;
   padding: 0;
@@ -102,6 +127,58 @@ html {
 }
 ```
 
+### Les sélecteurs
+
+Les sélecteurs permettent de sélectionner un élément HTML et de lui appliquer un style. Il existe 3 types de sélecteurs :
+- Les sélecteurs de balises : `p`, `h1`, `div` etc...
+- Les sélecteurs de classes : `.ma-classe`
+- Les sélecteurs d'id : `#mon-id`
+
+Il est possible de combiner des sélecteurs :
+- `p.ma-classe` : sélectionne tous les paragraphes qui ont la classe `ma-classe`
+- `p, h1` : sélectionne tous les paragraphes et tous les titres de niveau 1
+- `p .ma-classe` : sélectionne tous les éléments qui ont la classe `ma-classe` et qui sont à l'intérieur d'un paragraphe.
+
+Il faut donc mettre des classes et des id sur les éléments HTML pour pouvoir les sélectionner précisément avec du CSS.
+
+N'hésitez pas à créer des `div`dans le code HTML pour regrouper des éléments dans la même "boite".
+
+### Margin et padding
+
+Les marges et les paddings permettent de définir l'espace autour d'un élément. La différence entre les 2 est que les marges sont situées à l'extérieur de l'élément et les paddings à l'intérieur.
+
+![margin-padding](https://www.zonecss.fr/img/faq/margin.gif)
+
+### Changer la police
+
+Pour importer une police je recommande d'utiliser [Google Fonts](https://fonts.google.com/). Vous pouvez ensuite l'importer dans votre code HTML
+
+```html
+<!-- Code copié depuis Google Fonts directement -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Sail&display=swap" rel="stylesheet"/>
+```
+
+Vous pouvez ensuite utiliser la police dans votre code CSS :
+
+```css
+body {
+  font-family: 'Inter', sans-serif; /* Ce code indique que la police utilisée est Inter (celle importée) mais si le navigateur ne la charge pas, il utilisera sans-serif */
+}
+```
+
+### Les unités
+
+Il existe énormément d'unités différentes en CSS. Je vous conseille d'utiliser les unités suivantes :
+- `px` : pixels
+- `rem` : unité relative à la taille de la police de caractère
+- `%` : pourcentage de la taille de l'élément parent ayant une taille définie
+- `vh` : pourcentage de la taille de l'écran
+- `vw` : pourcentage de la largeur de l'écran
+
+Pour avoir un design responsive, il faut utiliser au maximum des unités relatives comme `%` ou `rem`.
+
 ### Les flexbox
 
 Les flexbox sont un moyen de positionner les éléments sur une page web. Il faut les utiliser dès que vous avez besoin d'aligner des éléments.
@@ -112,6 +189,7 @@ Voir sur ce [lien](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) pour
 
 Les grilles sont un autre moyen de positionner les éléments sur une page web. Elles sont moins utiles que les flexbox mais dans certains cas plus pratiques.
 
+Voir sur ce [lien](https://css-tricks.com/snippets/css/complete-guide-grid/) pour plus d'informations.
 
 ### Les media queries
 
@@ -142,7 +220,7 @@ Je vous conseille d'utiliser la syntaxe suivante :
 - Penser que les moteurs de recherche lisent la page html : il faut par exemple toujours mettre l'attribut `alt` à une balise `<img />` pour que le moteur de rechercher comprenne à quoi cela correspond.
 - N'oubliez pas de faire un site web "responsive", c'est à dire qui s'adapte à la taille de l'écran. Pour cela, vous pouvez utiliser les media queries CSS et préférer les unités comme `%` ou `rem` pour votre CSS.
 
-### Pour le design du site
+### Pour faire un joli site
 
 - Limitez vous à 1 ou 2 teintes de couleurs principales et n'utilisez que celles-ci pour votre site. Choisissez aussi une teinte de nuance de gris.
 - Toujours penser à l'accessibilité de votre site web : on ne met pas de texte noir sur fond foncé et pas de texte blanc sur fond clair. N'hésitez pas à récupérer les couleurs sur des sites comme [radix-ui](https://www.radix-ui.com/colors) ou à vérifier le contraste de votre site sur [contrast ratio](https://contrast-ratio.com/).
